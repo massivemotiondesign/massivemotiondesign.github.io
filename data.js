@@ -1,0 +1,103 @@
+window.SITE = {
+ "email": "favourndukwe305@gmail.com",
+ "videos": [
+  {
+   "id": "nightloom",
+   "video": "videos/nightloom/index.m3u8",
+   "cover": "covers/nightloom.jpg",
+   "preview": "previews/nightloom.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 18.0,
+   "title": "Nightloom",
+   "kind": "Motion design",
+   "type": "AI product promo",
+   "client": "",
+   "about": "You sleep, it ships. AI agents rebuild a coffee shop website overnight."
+  },
+  {
+   "id": "the-broken-bond",
+   "video": "videos/the-broken-bond/index.m3u8",
+   "cover": "covers/the-broken-bond.jpg",
+   "preview": "previews/the-broken-bond.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 176.4,
+   "title": "The Broken Bond",
+   "kind": "Animation",
+   "type": "original fantasy film",
+   "client": "",
+   "about": "Two warriors share every battle, until the cheers carry only one name."
+  },
+  {
+   "id": "the-christmas-gacha",
+   "video": "videos/the-christmas-gacha/index.m3u8",
+   "cover": "covers/the-christmas-gacha.jpg",
+   "preview": "previews/the-christmas-gacha.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 90.0,
+   "title": "The Christmas Gacha",
+   "kind": "Animation",
+   "type": "animated short film",
+   "client": "",
+   "about": "A boy opens a golden globe and flies off on a Christmas adventure. Made for the Binance Wallet Christmas contest."
+  },
+  {
+   "id": "full-circle",
+   "video": "videos/full-circle/index.m3u8",
+   "cover": "covers/full-circle.jpg",
+   "preview": "previews/full-circle.mp4",
+   "w": 1080,
+   "h": 1080,
+   "dur": 26.0,
+   "title": "Full Circle",
+   "kind": "Motion design",
+   "type": "lyric video",
+   "client": "",
+   "about": "Every word lands on something round: a coin, a moon, a clock, an eye."
+  },
+  {
+   "id": "kolo-christmas-film",
+   "video": "videos/kolo-christmas-film/index.m3u8",
+   "cover": "covers/kolo-christmas-film.jpg",
+   "preview": "previews/kolo-christmas-film.mp4",
+   "w": 1080,
+   "h": 1080,
+   "dur": 44.0,
+   "title": "Kolo Christmas film",
+   "kind": "Motion design",
+   "type": "brand film",
+   "client": "Kolo",
+   "about": "A phone rings, and an old savings box becomes a card for the holidays."
+  },
+  {
+   "id": "boomble",
+   "video": "videos/boomble/index.m3u8",
+   "cover": "covers/boomble.jpg",
+   "preview": "previews/boomble.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 18.0,
+   "title": "Boomble",
+   "kind": "Motion design",
+   "type": "messaging app promo",
+   "client": "",
+   "about": "Messages you can feel, in glossy bubble type."
+  },
+  {
+   "id": "motion-designer-or-animator",
+   "video": "videos/motion-designer-or-animator/index.m3u8",
+   "cover": "covers/motion-designer-or-animator.jpg",
+   "preview": "previews/motion-designer-or-animator.mp4",
+   "w": 1080,
+   "h": 1080,
+   "dur": 15.9,
+   "title": "Motion designer or animator?",
+   "kind": "Motion design",
+   "type": "intro film",
+   "client": "",
+   "about": "Why not both. A short introduction to MASSIVE."
+  }
+ ]
+};

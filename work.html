@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work | MASSIVE</title>
+<meta name="description" content="Motion design and animation videos by Favour.">
+<meta property="og:title" content="Work | MASSIVE">
+<meta property="og:description" content="Motion design and animation videos by Favour.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236b34ff'/%3E%3Cpath d='M8 24V9l8 8 8-8v15' fill='none' stroke='%23ffe34d' stroke-width='4.5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400..700&display=swap">
+<style>@view-transition{navigation:auto}</style>
+<script>try{const a=(sessionStorage.getItem('at')||'').split('|');sessionStorage.removeItem('at');if(a[1]){document.documentElement.style.setProperty('--cx',a[0]);document.documentElement.style.setProperty('--cy',a[1])}}catch{}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="workpage">
+<nav class="nav" aria-label="Main"><a href="index.html"><svg class="face" viewBox="0 0 400 400" aria-hidden="true"><circle class="skin" cx="200" cy="200" r="196" fill="#ffe34d"/><g><circle cx="130" cy="180" r="54" fill="#fff"/><circle class="pupil" cx="130" cy="180" r="27" fill="#1b0a45"/></g><g><circle cx="270" cy="180" r="54" fill="#fff"/><circle class="pupil" cx="270" cy="180" r="27" fill="#1b0a45"/></g><path d="M140 285q60 50 120 0" fill="none" stroke="#1b0a45" stroke-width="22" stroke-linecap="round"/></svg>Favour</a><a href="work.html" aria-current="page">Work</a><a href="index.html#about">About</a><a href="contact.html">Contact</a></nav>
+<main>
+<header class="head"><h1 class="fat">Work</h1><div class="chips" id="chips"></div></header>
+<div class="wall" id="wall" hidden></div>
+<div class="comp" id="blank" hidden><div><h2>The first videos are going up</h2><p>Check back shortly to watch them here.</p></div></div>
+<a class="next" href="contact.html" style="--on:var(--sun);--tx:var(--ink)">Contact <svg viewBox="0 0 48 32" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M0 16h43M29 2l14 14-14 14"/></svg></a>
+</main>
+<dialog id="player" aria-labelledby="capT"><video id="film" controls playsinline></video>
+<div class="cap"><div><h3 id="capT"></h3><p id="capP"></p></div><div class="acts"><button class="quiet" id="prev" type="button">Previous</button><button class="quiet" id="nxt" type="button">Next</button><button id="shut" type="button">Close</button></div></div></dialog>
+<footer class="foot" style="--fb:var(--ink);--ft:#cfc0f7"><span>MASSIVE, motion design by Favour</span></footer>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
